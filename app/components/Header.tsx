@@ -8,6 +8,8 @@ import { BsMenuAppFill } from 'react-icons/bs';
 import { BiMenu } from 'react-icons/bi';
 import { CgDarkMode } from 'react-icons/cg';
 import { MdDarkMode } from 'react-icons/md';
+import Logo from "@/public/images/Mzuni-logo-NEW-1515x1536.png"
+import Image from 'next/image';
 
 function Header() {
     const [show, setShow] = useState<boolean>(false)
@@ -16,7 +18,10 @@ function Header() {
         
         {/* left */}
         <div className="left flex justify-start w-full items-center gap-20">
-            <Link href={"/"} className=" font-bold text-xl">Muisa</Link>
+            <Link href={"/"} className=" font-bold text-xl flex items-center gap-2">
+                <Image src={Logo} className=" w-10 h-10 object-cover" alt="logo" />
+                Muisa
+            </Link>
 
             <nav className="nav1 items-center flex justify-start gap-3 font-normal text-md">
                 <Link href={"/"} className=" text-[#2ed61b] relative flex items-center">Community <div className=" w-2 h-2 relative -top-3 right-0  rounded-full bg-[#2ed61b]"></div></Link>

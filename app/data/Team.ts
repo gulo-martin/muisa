@@ -35,7 +35,7 @@ export const TeamProfile: TeamProps[] = [
     },
     {
         id: 3,
-        name: "Martin gulo",
+        name: "Kelvin",
         role: "Training Coordinator",
         description: "A nice team member focused on good training outcomes and support.",
         facebook: "facebook",

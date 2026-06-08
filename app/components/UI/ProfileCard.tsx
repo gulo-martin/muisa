@@ -17,7 +17,7 @@ interface ProfileCardProps {
 
 function ProfileCard( {name, ProfileImage, role, description, facebook, email, linkedIn} : ProfileCardProps) {
   return (
-    <div className=" bg-[#f6f6f6] scale-100 hover:scale-105 transition-all duration-200 p-3 grid grid-cols-3 w-full h-full border border-green-300 shadow-md select-none rounded-3xl">
+    <div className=" bg-[#fff] scale-100 hover:scale-105 transition-all duration-200 p-3 grid grid-cols-3 w-full h-full border border-green-300/0 shadow-sm select-none rounded-3xl">
 
         {/* left */}
         <div className="left h-full w-full flex flex-col col-span-1">
@@ -33,7 +33,7 @@ function ProfileCard( {name, ProfileImage, role, description, facebook, email, l
 
         {/* right */}
         <div className="right col-span-2 flex flex-col px-5">
-            <h1>{name}</h1>
+            <h1 className=" tracking-wider">{name}</h1>
             <p className=" font-normal text-sm mt-1">{role}</p>
             {/* <p className=" font-normal text-sm mt-3">{description} </p> */}
 

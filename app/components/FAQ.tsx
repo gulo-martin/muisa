@@ -16,13 +16,13 @@ import { FaQ } from 'react-icons/fa6';
       </div>
 
       {show && (
-        <div className=" bg-white  starting:top-30 ease-in-out transition-all duration-300 w-[95%] mx-auto contain-content md:w-[30%] border-2 border-green-500 h-[80vh] md:h-[70vh] z-40 fixed bottom-2 rounded-2xl p-2 py-5 overflow-scroll shadow-2xl right-2">
+        <div className=" bg-white  starting:top-30 ease-in-out transition-all duration-300 w-[95%] mx-auto contain-content md:w-[30%] border-2 border-green-500 max-h-[50vh] md:max-h-[70vh] z-40 fixed bottom-2 rounded-2xl p-2 py-5 overflow-scroll shadow-2xl right-2">
 
           <div className="div w-full justify-end items-center flex mb-3">
             <button onClick={() => setShow(!show)} className=" bg-green-500 hover:bg-green-400 active:bg-green-600 transition-all duration-200 p-2 rounded mx-2 text-white cursor-pointer">Close</button>
           </div>
           <div className="text  mx-auto col-span-1 px-2 md:p-4 w-full gap-2 flex flex-col h-[60vh] md:overflow-scroll">
-            {[1,2,3,4,5,6,7,8,9,10].map(i=>(
+            {[1,2,3,4,5].map(i=>(
                 <div key={i} className="quest text-sm border border-gray-200 border-r-4 border-r-green-600 community rounded w-full p-3 select-none">{i}. what is MUISA</div>
             ))}
             
