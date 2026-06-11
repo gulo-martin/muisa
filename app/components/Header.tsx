@@ -15,7 +15,7 @@ import { DiSpark } from 'react-icons/di';
 function Header() {
     const [show, setShow] = useState<boolean>(false)
   return (
-    <div className=" w-full  md:w-[90%] mt-2 bg-white md:rounded-b-2xl  z-50 sticky top-0 left-0 max-w-6xl mx-auto p-2 px-5 md:px-3 flex justify-between items-center">
+    <div className=" w-full  md:w-[90%] mt-1 md:mt-2 bg-white md:rounded-b-2xl  z-50 sticky top-0 left-0 max-w-6xl mx-auto p-2 px-5 md:px-3 flex justify-between items-center">
         
         {/* left */}
         <div className="left flex justify-start w-full items-center gap-20">
@@ -32,7 +32,7 @@ function Header() {
 
         </div>
         <div className="menu-bar flex items-center gap-3">
-            <MdDarkMode  className="menu-bar" size={27}/>
+            {/* <MdDarkMode  className="menu-bar" size={27}/> */}
             <BiMenu onClick={()=> setShow(!show)} className="menu-bar" size={30}/>
         </div>
         
