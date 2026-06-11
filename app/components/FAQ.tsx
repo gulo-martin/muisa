@@ -22,10 +22,17 @@ import { FaQ } from 'react-icons/fa6';
             <button onClick={() => setShow(!show)} className=" bg-green-500 hover:bg-green-400 active:bg-green-600 transition-all duration-200 p-2 rounded mx-2 text-white cursor-pointer">Close</button>
           </div>
           <div className="text  mx-auto col-span-1 px-2 md:p-4 w-full gap-2 flex flex-col h-[60vh] md:overflow-scroll">
-            {[1,2,3,4,5].map(i=>(
-                <div key={i} className="quest text-sm border border-gray-200 border-r-4 border-r-green-600 community rounded w-full p-3 select-none">{i}. what is MUISA</div>
+            {[
+              'What services does MUISA offer?',
+              'How can I contact the MUISA team?',
+              'What makes MUISA different from other communities?',
+              'Do you offer custom solutions for small businesses? or small communities',
+              'How quickly can MUISA start a new project?'
+            ].map((question, index) => (
+              <div key={index} className="quest text-sm border border-gray-200 border-r-4 border-r-green-600 community rounded w-full p-3 select-none">
+                {index + 1}. {question}
+              </div>
             ))}
-            
           </div>
 
         </div>
