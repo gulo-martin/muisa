@@ -13,31 +13,37 @@ function Team() {
 
     const HandleFirstChange = (e: any) => {
         e.preventDefault();
+
+        SetTeamList(TeamProfile);
         
         setLoading(true)
         setTimeout(() => {
          setLoading(false)
-        }, 3000);
+        }, 1000);
 
         SetFilteredTTeamList(teamList.slice(0,6))
     }
     const HandleSecondChange = (e: any) => {
         e.preventDefault();
 
-         setLoading(true)
+        SetTeamList(TeamProfile);
+
+        setLoading(true)
         setTimeout(() => {
          setLoading(false)
-        }, 3000);
+        }, 1000);
 
         SetFilteredTTeamList(teamList.slice(6,12))
     }
     const HandleThirdChange = (e: any) => {
         e.preventDefault();
 
+        SetTeamList(TeamProfile);
+
         setLoading(true)
         setTimeout(() => {
          setLoading(false)
-        }, 3000);
+        }, 1000);
         SetFilteredTTeamList(teamList.slice(12,18))
     }
 
@@ -73,7 +79,7 @@ function Team() {
 
                {!loading && (
                  <div className="dot w-full flex justify-center gap-5 mt-10">
-                    <div onClick={HandleFirstChange} className=" w-5 bg-[#22ad13] h-5 rounded-full"></div>
+                    <div onClick={HandleFirstChange} className=" w-5 bg-black/50 h-5 rounded-full"></div>
                     <div onClick={HandleSecondChange} className=" w-5 bg-black/50 h-5 rounded-full"></div>
                     <div onClick={HandleThirdChange}  className=" w-5 bg-black/50 h-5 rounded-full"></div>
                 </div>

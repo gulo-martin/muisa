@@ -3,11 +3,11 @@ import React from 'react'
 import Image from 'next/image';
 // import { LocateIcon, Phone } from 'lucide-react';
 import { MdEmail } from 'react-icons/md';
-import BgImage from "@/public/images/uriel-soberanes-MxVkWPiJALs-unsplash.jpg"
+import BgImage from "@/public/images/whole.jpg"
 import Link from 'next/link';
 import { BiPhone } from 'react-icons/bi';
 import { CiLocationOn } from 'react-icons/ci';
-// import ContactDetails from './ui/ContactDetails';
+import Logo from '@/public/images/Mzuni-logo-NEW-1515x1536.png';
 
 function Footer() {
   return (
@@ -17,16 +17,16 @@ function Footer() {
         <Image src={BgImage} className=" w-full h-full object-cover" alt="background image" />
       </div>
 
-      <div className=" z-0 absolute left-0 top-0 w-full h-full inset-0 bg-linear-to-r from-black to-black/91"></div>
+      <div className=" z-0 absolute left-0 top-0 w-full h-full inset-0 bg-linear-to-r from-black/90 to-black/90"></div>
 
       <div className=" 500 inner grid grid-cols-1 md:grid-cols-4 p-4 mx-auto max-w-7xl w-full my-3 gap-10 z-10 text-white">
 
           <div className="flex flex-col p-2">
               <div className="header flex flex-row gap-2 items-center">
-                <Image src="/public/images/Mzuni-logo-NEW-1515x1536.png" className=" " alt="logo" width={40} height={40}/>
+                <Image src={Logo} className=" " alt="logo" width={40} height={40}/>
                 <h1 className=" font-bold">Mzuni ict community</h1>
               </div>
-              <p className=" text-[13px] mt-2 leading-6">Trusted for quality products and friendly support. Contact us for any questions or assistance.</p>
+              <p className=" text-[13px] mt-2 leading-6">Good community stories and a nice experience tailored for your project goals.</p>
 
               <div className="socials flex gap-3 text-3xl flex-row mt-5 items-center cursor-pointer">
                {/* <ContactDetails/> */}

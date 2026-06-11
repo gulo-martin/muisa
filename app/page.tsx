@@ -6,6 +6,7 @@ import HomePage from "./components/Home";
 import News from "./components/News";
 import Services from "./components/Services";
 import Team from "./components/Team";
+import Testimonials from "./components/Testimonials";
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
       <Services/>
       <Team/>
       <Cta/>
+      <Testimonials/>
       <Footer/>
 
     </div>

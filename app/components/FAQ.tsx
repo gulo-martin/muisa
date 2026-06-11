@@ -10,7 +10,7 @@ import { FaQ } from 'react-icons/fa6';
 
   return (
    <div className=" w-full relative ">
-      <div onClick={() => setShow(!show)} className=" z-40 fixed bottom-5 right-5 md:bottom-10 md:right-10 shadow bg-linear-to-l from-[#22ad13] to-[#24c413] p-2 rounded-full w-13 h-13 flex justify-center items-center animate-bounce hover:animate-none transition-all">
+      <div onClick={() => setShow(!show)} className=" z-40 fixed bottom-5 right-5 md:bottom-10 md:right-10 shadow bg-linear-to-r from-green-500 to-green-800 p-2 rounded-full w-13 h-13 flex justify-center items-center animate-bounce hover:animate-none transition-all">
         {/* <FaQuestion/> */}
         <FaQuora className=" text-white text-2xl"/>
       </div>
