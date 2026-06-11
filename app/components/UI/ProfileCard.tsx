@@ -38,9 +38,9 @@ function ProfileCard( {name, ProfileImage, role, description, facebook, email, l
             {/* <p className=" font-normal text-sm mt-3">{description} </p> */}
 
              <div className="links mt-5 px-0 flex items-center gap-2 text-sm">
-                {linkedIn == null  ? (<div></div>) : ( <FaLinkedin className=" text-blue-600 text-2xl"/>)}
-                {facebook == null  ? (<div></div>) : (    <FaFacebook className=" text-blue-600 text-2xl"/>)}
-                {email == null  ? (<div></div>) : ( <MdEmail className=" text-black text-2xl"/>)}
+                {linkedIn == null  ? (<div></div>) : ( <FaLinkedin className=" text-blue-600 text-xl"/>)}
+                {facebook == null  ? (<div></div>) : (    <FaFacebook className=" text-blue-600 text-xl"/>)}
+                {email == null  ? (<div></div>) : ( <MdEmail className=" text-black text-xl"/>)}
 
             </div>
         </div>

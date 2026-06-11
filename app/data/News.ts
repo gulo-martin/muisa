@@ -8,63 +8,35 @@ interface NewsDataProps {
     description: string;
     role: string;
     activity_date: string;
+    due_date: string | null;
 }
-import Panda from "@/public/images/alex-knight-2EJCSULRwC8-unsplash.jpg"
+import CCNA_ONE from "@/public/images/news/Screenshot_20260530-201219 (1).png"
+import IN_DAY from "@/public/images/news/Screenshot_20260530-201219 (1).png"
+
+
 
 export const NewsData: NewsDataProps[] = [
     {
         id: 1,
-        name: "Victor Abalawe",
-        role: "President",
+        name: "CCNA1 - Apply now",
+        role: "user",
         description: "A strong, nice leader with good project direction and clarity.",
         facebook: "facebook",
-        image: Panda,
-        activity_date: "May 27, 2026"
+        image: CCNA_ONE,
+        activity_date: "May 27, 2026",
+        due_date: "June 27, 2026"
     },
     {
         id: 2,
-        name: "Martin gulo",
-        role: "Training Coordinator",
+        name: "Open Innovation Day 2026",
+        role: "user",
         description: "A nice team member focused on good training outcomes and support.",
         facebook: "facebook",
-        image: Panda,
-        activity_date: "May 27, 2026"
+        image: IN_DAY,
+        activity_date: "May 27, 2026",
+        due_date: "June 27, 2026"
     },
-    {
-        id: 3,
-        name: "Martin gulo",
-        role: "Training Coordinator",
-        description: "A nice team member focused on good training outcomes and support.",
-        facebook: "facebook",
-        image: Panda,
-        activity_date: "May 27, 2026"
-    },
-    {
-        id: 4,
-        name: "Martin gulo",
-        role: "Training Coordinator",
-        description: "A nice team member focused on good training outcomes and support.",
-        facebook: "facebook",
-        image: Panda,
-        activity_date: "May 27, 2026"
-    },
-    {
-        id: 5,
-        name: "Martin gulo",
-        role: "Training Coordinator",
-        description: "A nice team member focused on good training outcomes and support.",
-        facebook: "facebook",
-        image: Panda,
-        activity_date: "May 27, 2026"
-    },
-    {
-        id: 6,
-        name: "Martin gulo",
-        role: "Training Coordinator",
-        description: "A nice team member focused on good training outcomes and support.",
-        facebook: "facebook",
-        image: Panda,
-        activity_date: "May 27, 2026"
-    }
+ 
+  
     
 ]

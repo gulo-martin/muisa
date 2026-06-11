@@ -10,18 +10,20 @@ interface TeamProps {
     description: string;
     role: string;
 }
-import Panda from "@/public/images/team/panda.jpg"
+
+import pic from "@/public/images/team/IMG-20260517-WA0044.jpg"
+import pic2 from "@/public/images/team/panda.jpg"
 
 export const TeamProfile: TeamProps[] = [
     {
         id: 1,
-        name: "Victor Abalawe",
+        name: "Martin gulo",
         role: "President",
         description: "A strong, nice leader with good project direction and clarity.",
         facebook: "facebook",
         email: "martingulo28@gmail.com",
         linkedIn: "linkedIn",
-        image: Panda,
+        image: pic,
     },
     {
         id: 2,
@@ -31,17 +33,17 @@ export const TeamProfile: TeamProps[] = [
         facebook: "facebook",
         email: "martingulo28@gmail.com",
         linkedIn: "linkedIn",
-        image: Panda,
+        image: pic2,
     },
     {
         id: 3,
-        name: "Kelvin",
+        name: "Martin gulo",
         role: "Training Coordinator",
         description: "A nice team member focused on good training outcomes and support.",
         facebook: "facebook",
         email: "martingulo28@gmail.com",
         linkedIn: "linkedIn",
-        image: Panda,
+        image: pic2,
     },
     {
         id: 4,
@@ -51,7 +53,7 @@ export const TeamProfile: TeamProps[] = [
         facebook: "facebook",
         email: "martingulo28@gmail.com",
         linkedIn: "linkedIn",
-        image: Panda,
+        image: pic2,
     },
     {
         id: 5,
@@ -61,7 +63,7 @@ export const TeamProfile: TeamProps[] = [
         facebook: "facebook",
         email: "martingulo28@gmail.com",
         linkedIn: "linkedIn",
-        image: Panda,
+        image: pic2,
     },
     {
         id: 6,
@@ -71,7 +73,7 @@ export const TeamProfile: TeamProps[] = [
         facebook: "facebook",
         email: "martingulo28@gmail.com",
         linkedIn: "linkedIn",
-        image: Panda,
+        image: pic2,
     },
     {
         id: 7,
@@ -81,7 +83,7 @@ export const TeamProfile: TeamProps[] = [
         facebook: "facebook",
         email: "martingulo28@gmail.com",
         linkedIn: "linkedIn",
-        image: Panda,
+        image: pic2,
     },
     {
         id: 8,
@@ -91,7 +93,7 @@ export const TeamProfile: TeamProps[] = [
         facebook: "facebook",
         email: "martingulo28@gmail.com",
         linkedIn: "linkedIn",
-        image: Panda,
+        image: pic2,
     },
     {
         id: 9,
@@ -101,7 +103,7 @@ export const TeamProfile: TeamProps[] = [
         facebook: "facebook",
         email: "martingulo28@gmail.com",
         linkedIn: "linkedIn",
-        image: Panda,
+        image: pic2,
     },
     {
         id: 10,
@@ -111,7 +113,7 @@ export const TeamProfile: TeamProps[] = [
         facebook: "facebook",
         email: "martingulo28@gmail.com",
         linkedIn: "linkedIn",
-        image: Panda,
+        image: pic2,
     },
     {
         id: 11,
@@ -121,7 +123,7 @@ export const TeamProfile: TeamProps[] = [
         facebook: "facebook",
         email: "martingulo28@gmail.com",
         linkedIn: "linkedIn",
-        image: Panda,
+        image: pic2,
     },
      {
         id: 12,
@@ -131,7 +133,7 @@ export const TeamProfile: TeamProps[] = [
         facebook: "facebook",
         email: "martingulo28@gmail.com",
         linkedIn: "linkedIn",
-        image: Panda,
+        image: pic2,
     },
     {
         id: 13,
@@ -141,7 +143,7 @@ export const TeamProfile: TeamProps[] = [
         facebook: "facebook",
         email: "martingulo28@gmail.com",
         linkedIn: "linkedIn",
-        image: Panda,
+        image: pic2,
     },
      {
         id: 14,
@@ -151,7 +153,7 @@ export const TeamProfile: TeamProps[] = [
         facebook: "facebook",
         email: "martingulo28@gmail.com",
         linkedIn: "linkedIn",
-        image: Panda,
+        image: pic2,
     },
     {
         id: 15,
@@ -161,7 +163,7 @@ export const TeamProfile: TeamProps[] = [
         facebook: "facebook",
         email: "martingulo28@gmail.com",
         linkedIn: "linkedIn",
-        image: Panda,
+        image: pic2,
     },
       {
         id: 16,
@@ -171,6 +173,6 @@ export const TeamProfile: TeamProps[] = [
         facebook: "facebook",
         email: "martingulo28@gmail.com",
         linkedIn: "linkedIn",
-        image: Panda,
+        image: pic2,
     },
 ]

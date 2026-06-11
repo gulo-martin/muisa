@@ -12,10 +12,10 @@ function Services() {
             
             {[1,2,3,4].map((i) => (
                 <div key={i} className=" border border-gray-50 p-2  h-full w-full flex flex-col">
-                    <div className=" bg-[#22ad13] h-5"></div>
+                    <div className=" bg-[#22ad13] h-4"></div>
 
-                    <div className="Image h-[20vh] contain-content">
-                        <Image src={BG} className="  object-cover" alt={"imge"}/>
+                    <div className="Image h-[30vh] contain-content">
+                        <Image src={BG} className=" h-full object-cover" alt={"imge"}/>
                     </div>
 
                     <h1 className=" font-bold mt-3 tracking-wide">Digital Advocacy</h1>

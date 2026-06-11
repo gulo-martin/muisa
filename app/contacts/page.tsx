@@ -1,5 +1,5 @@
 import React from 'react'
-import BG from "@/public/images/bea7c761ad254eeb9ca24982354750af.jpg";
+import BG from "@/public/images/alex-knight-2EJCSULRwC8-unsplash.jpg";
 import Image from 'next/image';
 import { BiPhone } from 'react-icons/bi';
 import Link from 'next/link';

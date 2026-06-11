@@ -56,7 +56,7 @@ function Team() {
                 <p className=" text-gray-500 font-normal">Start exploring</p>
                 <h1 className=" text-3xl md:text-5xl w-full md:w-[60%]">Our passionate team of creative professionals</h1>
                 
-                <div className="grid w-full grid-cols-1 md:grid-cols-3 mt-10 gap-5 md:gap-10">
+                <div className="grid w-full grid-cols-1 md:grid-cols-3 mt-10 py-10 gap-5 md:gap-5">
                     
                     {loading ? (
                         [1,2,3,4,5,6].map((i) => (
