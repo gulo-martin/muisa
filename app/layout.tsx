@@ -5,7 +5,6 @@ import "./globals.css";
 import FAQ from "./components/FAQ";
 import Header from "./components/Header";
 
-
 export const metadata: Metadata = {
   title: "muisa",
   description: "Mzuzu university ICT community",
