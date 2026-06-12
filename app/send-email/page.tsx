@@ -2,6 +2,7 @@ import React from 'react'
 import BG from "@/public/images/uriel-soberanes-MxVkWPiJALs-unsplash.jpg";
 import Image from 'next/image';
 import Link from 'next/link';
+import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: "contact-email",

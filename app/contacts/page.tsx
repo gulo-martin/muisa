@@ -5,6 +5,7 @@ import { BiPhone } from 'react-icons/bi';
 import Link from 'next/link';
 import { MdEmail } from 'react-icons/md';
 import { FaFacebook, FaTiktok } from 'react-icons/fa';
+import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: "stay-in-touch",
