@@ -1,12 +1,16 @@
+"use client"
 import Image from 'next/image';
-import React from 'react'
+import React, { useState } from 'react'
 import BgImage from "@/public/images/uriel-soberanes-MxVkWPiJALs-unsplash.jpg";
 import { FaFacebook, FaLinkedinIn, FaWhatsapp } from 'react-icons/fa';
-import { FaInstagram, FaTiktok } from 'react-icons/fa6';
-import { BiCode, BiPhone, BiPlayCircle, BiRightArrow } from 'react-icons/bi';
+import {  FaTiktok } from 'react-icons/fa6';
+import { BiCode, BiPhone, BiPlayCircle } from 'react-icons/bi';
 import { BsArrowRight } from 'react-icons/bs';
+import PopUpVideo from './UI/PopUpVideo';
 
 function Home() {
+
+  const [show, setShow] = useState<boolean>(false)
   return (
     <div className=" w-full md:w-[90%] mx-auto md:max-w-6xl  h-full py-2 relative">
         
@@ -27,7 +31,7 @@ function Home() {
                 </div>
 
                 <div className="w-full mt-0 flex h-full justify-start items-center gap-3">
-                  <div className=" relative hover:top-1 border border-[#22ad13]/50 backdrop-blur-2xl flex rounded-full justify-center items-center  p-3"> <BiPlayCircle size={25}/></div>
+                  <div onClick={()=>setShow(!show)} className=" relative hover:top-1 border border-[#22ad13]/50 backdrop-blur-2xl flex rounded-full justify-center items-center  p-3"> <BiPlayCircle size={25}/></div>
                   <button className=" relative hover:-top-1 border border-[#22ad13]/50  flex  items-center gap-3 bg-[#2ed61b] hover:bg-[#36eb22] active:bg-[#23d110] cursor-pointer transition-all duration-200 text-white p-3 rounded-full px-9">Get Started <BsArrowRight/> </button>
                 </div>
 
@@ -42,6 +46,10 @@ function Home() {
               </div>
         
         </div>
+
+        {show && (
+          <div onClick={()=>setShow(!show)} className=" w-full"> <PopUpVideo /> </div> 
+        )}
 
     </div>
   )
