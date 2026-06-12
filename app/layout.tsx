@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Roboto } from "next/font/google";
-import { Analytics } from '@vercel/analytics/next';
+// import { Analytics } from '@vercel/analytics/next';
 import "./globals.css";
 import FAQ from "./components/FAQ";
 import Header from "./components/Header";
@@ -26,7 +26,7 @@ export default function RootLayout({
         <Header/>
         {children}
         <FAQ/>
-        <Analytics />
+        {/* <Analytics /> */}
       </body>
     </html>
   );
