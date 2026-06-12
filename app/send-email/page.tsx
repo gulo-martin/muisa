@@ -3,11 +3,15 @@ import BG from "@/public/images/uriel-soberanes-MxVkWPiJALs-unsplash.jpg";
 import Image from 'next/image';
 import Link from 'next/link';
 
+export const metadata: Metadata = {
+  title: "contact-email",
+};
+
 function page() {
   return (
     <div className=" starting:opacity-0 transition-all duration-100 w-full h-full flex flex-col md:overflow-hidden min-h-screen md:grid grid-cols-1 md:grid-cols-3">
-        <div className="left col-span-1 md:col-span-2 w-full h-[100vh] contain-content">
-            <Image src={BG} className=" object-cover " alt="image"/>
+        <div className="left col-span-1 md:col-span-2 w-full h-[20vh] md:h-[100vh] contain-content">
+            <Image src={BG} className="  object-cover " alt="image"/>
         </div>
 
         <div className="right  pt-10 md:pt-0  w-full h-full flex justify-center items-center col-span-1">

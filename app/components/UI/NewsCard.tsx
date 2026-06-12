@@ -14,9 +14,9 @@ interface NewsProps {
 function NewsCard({image, due_date, name, description,activity_date , facebook} : NewsProps) {
   return (
     <div className=" font-normal rounded p-0 select-none shadow-md h-full w-full flex flex-col">
-        <a target="_blank" rel="noreferrer" href={`/images/news/${image.src.split("/")[4]}`} onClick={(e) => { e.stopPropagation()}} className="Image h-[40vh] md:h-[30vh] w-full contain-content cursor-zoom-in">
+        <div  onClick={(e) => { e.stopPropagation()}} className="Image h-[30vh] w-full contain-content cursor-zoom-in">
             <Image src={image} className=" h-full  object-cover" alt={name}/>
-        </a>
+        </div>
 
         <div className="details w-full px-4 py-4">
             <h1 className=" font-bold  tracking-wide">{name}  </h1>

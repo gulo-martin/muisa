@@ -6,7 +6,6 @@ import FAQ from "./components/FAQ";
 import Header from "./components/Header";
 
 
-
 export const metadata: Metadata = {
   title: "muisa",
   description: "Mzuzu university ICT community",
@@ -23,9 +22,7 @@ export default function RootLayout({
       className={`  h-full `}
     >
       <body className="min-h-full flex flex-col relative w-full">
-        <Header/>
         {children}
-        <FAQ/>
         {/* <Analytics /> */}
       </body>
     </html>

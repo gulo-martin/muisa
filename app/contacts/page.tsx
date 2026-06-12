@@ -6,6 +6,10 @@ import Link from 'next/link';
 import { MdEmail } from 'react-icons/md';
 import { FaFacebook, FaTiktok } from 'react-icons/fa';
 
+export const metadata: Metadata = {
+  title: "stay-in-touch",
+};
+
 function page() {
   return (
     <div className=" w-full md:overflow-hidden min-h-[50vh] flex flex-col md:grid grid-cols-1 md:grid-cols-3">
